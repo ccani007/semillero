@@ -1,0 +1,20 @@
+---
+title: "¿Quién dirige el semillero?"
+---
+
+::: {.bio}
+![](img/catalina.jpg){.bio-photo fig-alt="Foto de Catalina Cañizares"}
+
+::: {.bio-text}
+[Catalina Cañizares, Ph.D.]{.bio-name}
+[Profesora asistente · Departamento de Psicología · Universidad de los Andes]{.bio-role}
+
+Soy psicóloga y magíster en Psicología Clínica y de la Salud de la Universidad de los Andes, y doctora en Bienestar Social (*Social Welfare*) de Florida International University, donde estudié como becaria Fulbright. Antes de volver a Los Andes fui investigadora posdoctoral (*Provost Postdoctoral Fellow*) en el Departamento de Psicología Aplicada de New York University, donde trabajé con el centro ARCADIA en prevención del suicidio adolescente.
+
+Mi investigación busca entender cómo el riesgo de suicidio en adolescentes emerge de los contextos en los que viven (la escuela, el barrio, las políticas) y cómo anticiparlo a tiempo para prevenirlo. Para eso combino la psicología del desarrollo con la ciencia de datos y el aprendizaje automático.
+
+R es parte central de mi trabajo: desarrollo paquetes, enseño R a psicólog@s e investigador@s de las ciencias sociales en español e inglés, y fui becaria *Opportunity Scholar* de posit::conf 2025. Antes de dedicarme a la investigación trabajé como psicóloga clínica, y esa experiencia sigue guiando las preguntas que me hago.
+
+[🌐 Sitio web](https://ccani007.github.io/ccani_website/) · [💻 GitHub](https://github.com/ccani007) · [🆔 ORCID](https://orcid.org/0000-0002-6854-5205)
+:::
+:::

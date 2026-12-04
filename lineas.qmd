@@ -1,0 +1,77 @@
+---
+title: "Líneas de investigación"
+---
+
+## Prevención del suicidio y promoción de la salud mental en adolescentes y adult@s jóvenes
+
+Buscamos comprender, predecir y prevenir los factores que contribuyen al suicidio y a otros problemas de salud mental en adolescentes y adult@s jóvenes. Nos interesa especialmente identificar **oportunidades de prevención temprana** y desarrollar herramientas, intervenciones y sistemas de información que fortalezcan la **toma de decisiones basada en evidencia** en contextos educativos, comunitarios y de política pública.
+
+La idea de fondo es que el riesgo de suicidio no es solo algo que le pasa "por dentro" a una persona. Surge de la combinación de lo que ocurre en su vida, su familia, su colegio, su barrio y las políticas que la rodean, y cambia con el tiempo. Si el riesgo está en el contexto, la prevención también tiene que estar ahí.
+
+## Cuatro sublíneas, un mismo ciclo
+
+Las sublíneas no son temas sueltos. Son los pasos de un mismo camino, que va de entender el problema a cambiar las decisiones que se toman sobre él.
+
+1. **Entender.** ¿Qué condiciones del contexto se asocian con el riesgo?
+2. **Anticipar.** ¿Podemos identificar el riesgo a tiempo?
+3. **Intervenir.** ¿Qué funciona para prevenirlo?
+4. **Decidir.** ¿Cómo llega la evidencia a quienes toman decisiones?
+
+### 🏘️ 1. Determinantes sociales, ambientales y comunitarios de la salud mental
+
+Estudiamos cómo las condiciones en las que crecen l@s adolescentes (su colegio, su barrio, su acceso a servicios, las desigualdades que viven) se relacionan con su salud mental.
+
+- Influencia de escuelas, vecindarios y condiciones sociales.
+- Factores de riesgo y protección en múltiples niveles.
+- Desigualdades en salud mental.
+
+Nos preguntamos por qué el riesgo es más alto en unos colegios o barrios que en otros, y qué protege a l@s adolescentes que viven en contextos adversos.
+
+Por ejemplo, la relación entre el consumo de agua y los intentos de suicidio en adolescentes de Estados Unidos, o cómo distintas formas de victimización se asocian con pensamientos y conductas suicidas.
+
+### 🤖 2. Ciencia de datos y aprendizaje automático para la prevención del suicidio
+
+Usamos modelos estadísticos y de aprendizaje automático para identificar quién está en mayor riesgo y cuáles combinaciones de factores importan más, integrando información de la persona y de su contexto.
+
+- Modelos predictivos de riesgo.
+- Integración de datos individuales y contextuales.
+- Inteligencia artificial aplicada a la salud mental.
+
+Nos preguntamos qué tan bien podemos anticipar un intento de suicidio con encuestas escolares, y si los modelos son igual de precisos para todos los grupos de adolescentes.
+
+Por ejemplo, modelos supervisados y árboles de decisión con la Encuesta de Conductas de Riesgo Juvenil de Estados Unidos (YRBS) para predecir intentos de suicidio, y el uso de inteligencia artificial para codificar entrevistas motivacionales.
+
+### 🏫 3. Desarrollo y evaluación de intervenciones preventivas
+
+Diseñamos, adaptamos y evaluamos programas de prevención, sobre todo en colegios, para saber si de verdad funcionan, para quién y por qué.
+
+- Programas escolares de promoción de la salud mental.
+- Prevención del suicidio basada en evidencia.
+- Evaluación de impacto mediante ensayos aleatorizados y métodos experimentales.
+
+Nos preguntamos qué se ha probado en América Latina y qué tan sólida es esa evidencia, y cómo adaptar un programa que funcionó en otro país a nuestro contexto.
+
+Por ejemplo, la revisión sistemática de intervenciones en América Latina y España, el ensayo aleatorizado de *Directing Change* (un concurso de cortometrajes escolares) y la adaptación cultural de una intervención para jóvenes afectados por el conflicto armado en Colombia.
+
+### 🗄️ 4. Sistemas de datos para investigación y política pública
+
+Construimos la infraestructura para que los datos de salud, educación y otros sectores puedan conectarse y usarse para tomar mejores decisiones.
+
+- Integración de datos administrativos de múltiples sectores.
+- Infraestructura de datos para la prevención del suicidio.
+- Herramientas para la toma de decisiones basada en evidencia.
+
+Nos preguntamos qué datos existen sobre la salud mental de l@s adolescentes y qué les falta, y cómo cambian las conclusiones según cómo manejamos los datos incompletos.
+
+Por ejemplo, el desarrollo de un sistema de datos para la prevención del suicidio juvenil, el proyecto *Braiding Data to Save Lives* y el estudio de cómo el manejo de datos perdidos cambia lo que sabemos sobre el suicidio adolescente.
+
+## ¿Y R en todo esto?
+
+Cada sublínea tiene un componente computacional. Por eso los talleres de R no son un complemento: son la forma en que hacemos la investigación.
+
+| Sublínea | Lo que aprendes en R |
+|---|---|
+| Determinantes sociales | Modelos multinivel, datos espaciales (`sf`), mapas |
+| Ciencia de datos y aprendizaje automático | `tidymodels`, validación cruzada, métricas de desempeño, equidad de los modelos |
+| Intervenciones preventivas | Análisis de ensayos, tamaños del efecto, datos perdidos (`mice`) |
+| Sistemas de datos | Integración de bases, documentación, tableros con Shiny y Quarto |

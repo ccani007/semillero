@@ -1,0 +1,40 @@
+project:
+  type: website
+  output-dir: _site
+
+lang: es
+
+website:
+  title: "CreceR"
+  site-url: https://ccani007.github.io/semillero/
+  description: "Semillero de investigación en desarrollo infantil y adolescente y salud mental, con R · Universidad de los Andes"
+  page-navigation: true
+  navbar:
+    background: "#5b2a86"
+    foreground: "#ffffff"
+    logo: img/logo-uniandes.png
+    logo-alt: "Universidad de los Andes · Departamento de Psicología"
+    left:
+      - href: objetivos.qmd
+        text: Objetivos
+      - href: lineas.qmd
+        text: Líneas de investigación
+      - href: metodologia.qmd
+        text: Metodología
+      - href: proyectos.qmd
+        text: Proyectos y publicaciones
+      - href: dirige.qmd
+        text: Quién dirige
+      - href: perfil.qmd
+        text: ¿Quién puede unirse?
+  page-footer:
+    left: "Semillero CreceR · Universidad de los Andes · 2026"
+    center: "Dirigido por [Catalina Cañizares, Ph.D.](https://ccani007.github.io/ccani_website/)"
+    right: "Hecho con [Quarto](https://quarto.org) y 💙 por R"
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: false
+    page-layout: article
+    smooth-scroll: true

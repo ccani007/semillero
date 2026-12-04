@@ -1,0 +1,33 @@
+---
+title: "¿Quién puede unirse?"
+---
+
+## Perfil de estudiantes
+
+CreceR está abierto a **estudiantes de psicología** interesad@s en la salud mental de niños, niñas, adolescentes y jóvenes.
+
+Traes la teoría del desarrollo, la salud mental y la mirada clínica y comunitaria. Aquí aprendes a programar en R desde cero y a trabajar con datos reales.
+
+## Cómo vincularte
+
+Puedes hacer parte del semillero **con créditos académicos** o **de manera voluntaria**. En los dos casos vienes a las sesiones y trabajas en los proyectos.
+
+## Lo que buscamos
+
+- Interés genuino por la salud mental y la prevención del suicidio.
+- Ganas de aprender R, **sin importar el nivel de partida**.
+- Compromiso con las sesiones presenciales y con el trabajo en equipo.
+- Responsabilidad y cuidado en el manejo de información sensible.
+
+## Lo que ofrecemos
+
+- Participación en proyectos de investigación reales.
+- Formación práctica y continua en R.
+- Oportunidades de coautoría y de presentar en eventos académicos.
+- Acompañamiento en la formulación de tesis, prácticas y propuestas de posgrado.
+
+## ¿Cómo unirse?
+
+Cuéntanos quién eres, qué estudias y por qué te interesa el semillero.
+
+[Escríbenos](https://ee.kobotoolbox.org/x/a896yhmR){target="_blank"}

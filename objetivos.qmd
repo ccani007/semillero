@@ -1,0 +1,32 @@
+---
+title: ""
+---
+
+## Objetivo general
+
+Formar estudiantes de psicología en la **investigación sobre la salud mental de niños, niñas, adolescentes y jóvenes**, con énfasis en la prevención del suicidio, mediante su participación activa en proyectos de investigación y el desarrollo sistemático de **habilidades de programación en R** aplicadas a las ciencias sociales.
+
+## Objetivos específicos
+
+### 🔬 En investigación
+
+- Participar en todas las etapas de un proyecto: pregunta, literatura, diseño, análisis, escritura y difusión.
+- Buscar, sintetizar y evaluar críticamente literatura científica.
+- Aprender a pensar el riesgo y la protección en varios niveles: individuo, familia, escuela, barrio y política pública.
+- Coautorar productos: pósters, ponencias, artículos, informes técnicos y propuestas de financiación.
+
+### 💻 En R
+
+- Importar, limpiar y transformar datos con el `tidyverse`.
+- Visualizar datos de forma clara y honesta con `ggplot2`.
+- Ajustar e interpretar modelos estadísticos y de aprendizaje automático (`tidymodels`).
+- Producir reportes, presentaciones y sitios web reproducibles con Quarto.
+- Trabajar de forma colaborativa y ordenada con Git y GitHub.
+
+### 🤝 En comunidad
+
+- Construir un espacio de aprendizaje entre pares.
+- Practicar la ciencia abierta: código compartido, datos documentados y resultados reproducibles.
+- Comunicar hallazgos a públicos no académicos: escuelas, comunidades y tomador@s de decisiones.
+
+De aquí te llevas experiencia real en investigación y un portafolio de código en R que puedes mostrar.

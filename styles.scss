@@ -1,0 +1,136 @@
+/*-- scss:defaults --*/
+
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..700&family=JetBrains+Mono:wght@400;600&display=swap');
+
+// Paleta del lazo de prevención del suicidio (turquesa + morado) con acento amarillo
+$ink:          #231a33;
+$slate:        #544a66;
+$border:       #ddd6e8;
+$petrol:       #0e8a8f;
+$petrol-light: #e2f4f4;
+$amber:        #c98a00;
+$amber-light:  #fff6d6;
+$plum:         #5b2a86;
+$plum-light:   #efe7f7;
+$forest:       #7b4fb5;
+$forest-light: #f3edfb;
+
+$body-color: $ink;
+$link-color: $plum;
+$primary:    $plum;
+$font-family-sans-serif: "EB Garamond", Georgia, "Times New Roman", serif;
+$font-family-monospace: "JetBrains Mono", SFMono-Regular, Menlo, monospace;
+$headings-font-family: "EB Garamond", Georgia, serif;
+$headings-font-weight: 600;
+$font-size-root: 18px;
+
+/*-- scss:rules --*/
+
+h2 {
+  margin-top: 2.2rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 2px solid $border;
+}
+
+.navbar {
+  background: linear-gradient(90deg, $plum 0%, $petrol 100%) !important;
+  .navbar-brand img,
+  .navbar-logo {
+    height: 46px;
+    max-height: 46px;
+    width: auto;
+    margin-right: 0.85rem;
+    background: transparent;
+    padding: 0;
+  }
+}
+
+.horario {
+  margin: 1.3rem 0;
+  padding-left: 0.85rem;
+  border-left: 4px solid $petrol;
+  .cuando {
+    display: block;
+    font-family: $headings-font-family;
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: $plum;
+    line-height: 1.15;
+    margin-bottom: 0.15rem;
+  }
+  p:last-child { margin-bottom: 0; }
+}
+
+.hero {
+  padding: 2.2rem 0 1.4rem;
+  border-bottom: 4px solid;
+  border-image: linear-gradient(90deg, $petrol, $plum, $amber) 1;
+  margin-bottom: 1.5rem;
+  .hero-kicker {
+    font-size: 1.05rem;
+    color: $slate;
+    font-style: italic;
+  }
+  .hero-title {
+    font-family: $headings-font-family;
+    font-size: 3.2rem;
+    font-weight: 700;
+    line-height: 1.05;
+    margin: 0.2rem 0 0.7rem;
+    .r { color: $petrol; }
+  }
+  .hero-sub {
+    font-size: 1.3rem;
+    color: $slate;
+    max-width: 40rem;
+  }
+}
+
+h2 { color: $plum; }
+
+h3 {
+  margin-top: 1.6rem;
+  margin-bottom: 0.35rem;
+}
+
+.ejes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.2rem;
+  margin: 1.2rem 0 0.2rem;
+  @media (max-width: 768px) { grid-template-columns: 1fr; }
+  h3 { margin-top: 0; }
+}
+
+.bio {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 1.4rem;
+  align-items: start;
+  margin: 1.5rem 0;
+  @media (max-width: 768px) { grid-template-columns: 1fr; }
+  p:has(> .bio-photo), figure { margin: 0; }
+  .bio-photo {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+  }
+  .bio-name {
+    display: block;
+    font-family: $headings-font-family;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: $plum;
+  }
+  .bio-role {
+    display: block;
+    color: $slate;
+    font-style: italic;
+    margin-bottom: 0.8rem;
+  }
+}
+
+.nav-footer {
+  border-top: 2px solid $border;
+}

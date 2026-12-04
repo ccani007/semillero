@@ -1,0 +1,42 @@
+---
+title: ""
+pagetitle: "CreceR · Semillero de investigación"
+---
+
+**CreceR** es un semillero de investigación para estudiantes de psicología que quieren aprender a hacer investigación rigurosa y útil sobre el **desarrollo infantil y adolescente**, con énfasis en la **prevención del suicidio y la promoción de la salud mental**.
+
+## El semillero tiene dos ejes, y los dos avanzan juntos.
+
+::: {.ejes}
+::: {.eje}
+#### 🔬 Investigación
+
+Participamos en proyectos reales: desde la búsqueda y síntesis de literatura hasta el análisis de datos, la escritura de manuscritos y la búsqueda de financiación.
+:::
+
+::: {.eje}
+#### 💻 Habilidades en R
+
+Hay sesiones para aprender y descubrir lo que R ofrece a las ciencias sociales: manejo de datos, visualización, modelos, reportes reproducibles, sitios web y más.
+:::
+:::
+
+## Horario
+
+::: {.horario}
+[Primer semestre de 2027 · jueves, de 11:00 a 12:30]{.cuando}
+
+Puedes vincularte **con créditos** o **de manera voluntaria**. Si quieres hacer parte, [escríbenos por aquí](https://ee.kobotoolbox.org/x/a896yhmR){target="_blank"}.
+:::
+
+## Justificación
+
+El suicidio es una de las principales causas de muerte entre adolescentes y adult@s jóvenes en el mundo y en Colombia. Detrás de cada caso hay una historia de desarrollo que ocurre en familias, escuelas, barrios y sistemas de salud. Muchas de esas historias ofrecen **oportunidades de prevención temprana** que hoy no aprovechamos.
+
+Aprovecharlas exige investigador@s que puedan:
+
+- **Pensar el riesgo en contexto**: entender la salud mental como algo que emerge de condiciones individuales, sociales y estructurales, y no solo como un estado interno de la persona.
+- **Trabajar con datos complejos**: encuestas escolares, registros administrativos, datos de varios niveles y datos incompletos.
+- **Hacerlo de forma reproducible y abierta**, para que la evidencia llegue a escuelas, comunidades y tomador@s de decisiones.
+
+En la formación de pregrado en psicología, la teoría del desarrollo y la salud mental suele ir por un lado, y las herramientas para trabajar con datos por otro. **CreceR existe para juntarlas.** Un espacio donde estudiantes de psicología aprenden a investigar con R, trabajan en preguntas que importan y salen con un portafolio de código y productos de investigación.

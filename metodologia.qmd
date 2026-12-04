@@ -1,0 +1,42 @@
+---
+title: "Metodología de trabajo"
+---
+
+El semillero combina tres tipos de encuentros. Todos son **presenciales** y se alternan a lo largo del semestre para que la investigación y el aprendizaje de R avancen al mismo ritmo.
+
+### 💬 Sesiones de discusión
+
+Leemos y discutimos artículos, teorías y debates del campo: ¿qué es un "factor de riesgo"?, ¿cómo pensar el suicidio en contexto?, ¿qué hace que una intervención funcione? También presentamos avances de los proyectos y recibimos retroalimentación.
+
+### 💻 Talleres de R
+
+Sesiones prácticas, con computador, para aprender y descubrir lo que R ofrece a las ciencias sociales. Cada taller parte de un problema real de nuestros proyectos y termina con código que funciona.
+
+### 🛠️ Sesiones de trabajo
+
+Trabajo colaborativo en los proyectos del semillero:
+
+- Búsqueda sistemática de literatura.
+- Desagregación y extracción de información de esa literatura.
+- Análisis de datos y discusión de resultados.
+- Escritura de manuscritos, pósters y ponencias.
+- Búsqueda de financiación y preparación de propuestas.
+
+## Temario tentativo de los talleres de R
+
+| Bloque | Temas |
+|---|---|
+| Fundamentos | RStudio y proyectos, tipos de datos, `tidyverse`, datos ordenados (*tidy data*) |
+| Visualización | `ggplot2`, gráficos para publicación, mapas |
+| Modelos | Regresión, modelos multinivel, datos perdidos, introducción a `tidymodels` |
+| Comunicación reproducible | Quarto: reportes, presentaciones y sitios web (¡como este!) |
+| Colaboración | Git y GitHub, buenas prácticas de código |
+| Exploración | Shiny, análisis de texto, APIs y lo que el grupo quiera descubrir |
+
+## Ritmo del semestre
+
+- **Frecuencia:** una sesión semanal, alternando discusión, taller de R y trabajo.
+- **Trabajo autónomo:** lecturas cortas y ejercicios de R entre sesiones.
+- **Cierre de semestre:** cada equipo presenta un producto (póster, informe, sitio web o avance de manuscrito).
+
+No se necesita saber programar para empezar. Lo que sí se necesita es curiosidad y ganas de equivocarse con el código hasta que funcione.

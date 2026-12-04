@@ -1,0 +1,347 @@
+---
+lang: es
+format:
+  docx:
+    reference-doc: creceR-reference.docx
+    toc: false
+---
+
+![](creceR-titulo.png){width="3.6in"}
+
+::: {custom-style="Kicker"}
+Semillero de investigación · Universidad de los Andes
+:::
+
+::: {custom-style="Subtitulo"}
+Código, datos y desarrollo: investigamos la salud mental de niños, niñas, adolescentes y jóvenes, y aprendemos a hacerlo con R.
+:::
+
+Dirigido por Catalina Cañizares, Ph.D. · Departamento de Psicología
+
+# Presentación
+
+**CreceR** es un semillero de investigación para estudiantes de psicología que quieren aprender a hacer investigación rigurosa y útil sobre el **desarrollo infantil y adolescente**, con énfasis en la **prevención del suicidio y la promoción de la salud mental**.
+
+El nombre junta dos ideas: *crecer*, porque estudiamos cómo se desarrollan las personas y los contextos en los que viven, y *R*, el lenguaje de programación con el que analizamos, visualizamos y comunicamos los datos. También crecemos nosotr@s: como investigador@s y como programador@s.
+
+El semillero tiene dos ejes que avanzan juntos:
+
+::: {custom-style="Banda Turquesa"}
+[Eje 1 · Investigación]{custom-style="Titulo Turquesa"}
+
+Participamos en proyectos reales: desde la búsqueda y síntesis de literatura hasta el análisis de datos, la escritura de manuscritos y la búsqueda de financiación.
+:::
+
+::: {custom-style="Banda Lila"}
+[Eje 2 · Habilidades en R]{custom-style="Titulo Lila"}
+
+Tenemos sesiones dedicadas a aprender y descubrir todo lo que R ofrece a las ciencias sociales: manejo de datos, visualización, modelos, reportes reproducibles, sitios web y más.
+:::
+
+::: {custom-style="Destacado"}
+En CreceR no solo se gana experiencia en investigación. Igual de importante es aprender a programar: los dos ejes avanzan juntos y ninguno es secundario.
+:::
+
+En el primer semestre de 2027 nos reunimos los **jueves, de 11:00 a 12:30**. L@s estudiantes pueden vincularse con créditos académicos o de manera voluntaria.
+
+# Justificación
+
+El suicidio es una de las principales causas de muerte entre adolescentes y adult@s jóvenes en el mundo y en Colombia. Detrás de cada caso hay una historia de desarrollo que ocurre en familias, escuelas, barrios y sistemas de salud. Muchas de esas historias ofrecen **oportunidades de prevención temprana** que hoy no aprovechamos.
+
+Aprovecharlas exige investigador@s que puedan:
+
+- **Pensar el riesgo en contexto**: entender la salud mental como algo que emerge de condiciones individuales, sociales y estructurales, y no solo como un estado interno de la persona.
+- **Trabajar con datos complejos**: encuestas escolares, registros administrativos, datos de varios niveles y datos incompletos.
+- **Hacerlo de forma reproducible y abierta**, para que la evidencia llegue a escuelas, comunidades y tomador@s de decisiones.
+
+En la formación de pregrado en psicología, la teoría del desarrollo y la salud mental suele ir por un lado, y las herramientas para trabajar con datos por otro. **CreceR existe para juntarlas.** Un espacio donde estudiantes de psicología aprenden a investigar con R, trabajan en preguntas que importan y salen con un portafolio de código y productos de investigación.
+
+# ¿Quién dirige el semillero?
+
+![](../img/catalina.jpg){width="1.6in"}
+
+**Catalina Cañizares, Ph.D.**
+*Profesora asistente · Departamento de Psicología · Universidad de los Andes*
+
+Soy psicóloga y magíster en Psicología Clínica y de la Salud de la Universidad de los Andes, y doctora en Bienestar Social (*Social Welfare*) de Florida International University, donde estudié como becaria Fulbright. Antes de volver a Los Andes fui investigadora posdoctoral (*Provost Postdoctoral Fellow*) en el Departamento de Psicología Aplicada de New York University, donde trabajé con el centro ARCADIA en prevención del suicidio adolescente.
+
+Mi investigación busca entender cómo el riesgo de suicidio en adolescentes emerge de los contextos en los que viven (la escuela, el barrio, las políticas) y cómo anticiparlo a tiempo para prevenirlo. Para eso combino la psicología del desarrollo con la ciencia de datos y el aprendizaje automático.
+
+R es parte central de mi trabajo: desarrollo paquetes, enseño R a psicólog@s e investigador@s de las ciencias sociales en español e inglés, y fui becaria *Opportunity Scholar* de posit::conf 2025. Antes de dedicarme a la investigación trabajé como psicóloga clínica, y esa experiencia sigue guiando las preguntas que me hago.
+
+Sitio web: [ccani007.github.io/ccani_website](https://ccani007.github.io/ccani_website/) · GitHub: [github.com/ccani007](https://github.com/ccani007) · ORCID: [0000-0002-6854-5205](https://orcid.org/0000-0002-6854-5205)
+
+# Objetivos
+
+## Objetivo general
+
+Formar estudiantes de psicología en la **investigación sobre la salud mental de niños, niñas, adolescentes y jóvenes**, con énfasis en la prevención del suicidio, mediante su participación activa en proyectos de investigación y el desarrollo sistemático de **habilidades de programación en R** aplicadas a las ciencias sociales.
+
+## Objetivos específicos
+
+### En investigación
+
+- Participar en todas las etapas de un proyecto: pregunta, literatura, diseño, análisis, escritura y difusión.
+- Buscar, sintetizar y evaluar críticamente literatura científica.
+- Aprender a pensar el riesgo y la protección en varios niveles: individuo, familia, escuela, barrio y política pública.
+- Coautorar productos: pósters, ponencias, artículos, informes técnicos y propuestas de financiación.
+
+### En R
+
+- Importar, limpiar y transformar datos con el `tidyverse`.
+- Visualizar datos de forma clara y honesta con `ggplot2`.
+- Ajustar e interpretar modelos estadísticos y de aprendizaje automático (`tidymodels`).
+- Producir reportes, presentaciones y sitios web reproducibles con Quarto.
+- Trabajar de forma colaborativa y ordenada con Git y GitHub.
+
+### En comunidad
+
+- Construir un espacio de aprendizaje entre pares.
+- Practicar la ciencia abierta: código compartido, datos documentados y resultados reproducibles.
+- Comunicar hallazgos a públicos no académicos: escuelas, comunidades y tomador@s de decisiones.
+
+::: {custom-style="Destacado"}
+**¿Qué te llevas?** Experiencia real en investigación **y** un portafolio de código en R que puedes mostrar.
+:::
+
+# Líneas de investigación
+
+## Prevención del suicidio y promoción de la salud mental en adolescentes y adult@s jóvenes
+
+Buscamos comprender, predecir y prevenir los factores que contribuyen al suicidio y a otros problemas de salud mental en adolescentes y adult@s jóvenes. Nos interesa especialmente identificar **oportunidades de prevención temprana** y desarrollar herramientas, intervenciones y sistemas de información que fortalezcan la **toma de decisiones basada en evidencia** en contextos educativos, comunitarios y de política pública.
+
+::: {custom-style="Destacado"}
+**La idea de fondo:** el riesgo de suicidio no es solo algo que le pasa "por dentro" a una persona. Surge de la combinación de lo que ocurre en su vida, su familia, su colegio, su barrio y las políticas que la rodean, y cambia con el tiempo. Si el riesgo está en el contexto, la prevención también tiene que estar ahí.
+:::
+
+## Cuatro sublíneas, un mismo ciclo
+
+Las sublíneas no son temas sueltos: son los pasos de un mismo camino, que va de entender el problema a cambiar las decisiones que se toman sobre él.
+
+| 1 · Entender | 2 · Anticipar | 3 · Intervenir | 4 · Decidir |
+|:---:|:---:|:---:|:---:|
+| ¿Qué condiciones del contexto se asocian con el riesgo? | ¿Podemos identificar el riesgo a tiempo? | ¿Qué funciona para prevenirlo? | ¿Cómo llega la evidencia a quienes toman decisiones? |
+
+::: {custom-style="Banda Turquesa"}
+[1. Determinantes sociales, ambientales y comunitarios de la salud mental]{custom-style="Titulo Turquesa"}
+
+Estudiamos cómo las condiciones en las que crecen l@s adolescentes (su colegio, su barrio, su acceso a servicios, las desigualdades que viven) se relacionan con su salud mental.
+
+- Influencia de escuelas, vecindarios y condiciones sociales.
+- Factores de riesgo y protección en múltiples niveles.
+- Desigualdades en salud mental.
+
+[Preguntas que nos hacemos]{custom-style="Etiqueta"}
+
+- ¿Por qué el riesgo es más alto en unos colegios o barrios que en otros?
+- ¿Qué protege a l@s adolescentes que viven en contextos adversos?
+
+**Ejemplo:** la relación entre el consumo de agua y los intentos de suicidio en adolescentes de Estados Unidos, o cómo distintas formas de victimización se asocian con pensamientos y conductas suicidas.
+:::
+
+::: {custom-style="Banda Lila"}
+[2. Ciencia de datos y aprendizaje automático para la prevención del suicidio]{custom-style="Titulo Lila"}
+
+Usamos modelos estadísticos y de aprendizaje automático para identificar quién está en mayor riesgo y cuáles combinaciones de factores importan más, integrando información de la persona y de su contexto.
+
+- Modelos predictivos de riesgo.
+- Integración de datos individuales y contextuales.
+- Inteligencia artificial aplicada a la salud mental.
+
+[Preguntas que nos hacemos]{custom-style="Etiqueta"}
+
+- ¿Qué tan bien podemos anticipar un intento de suicidio con encuestas escolares?
+- ¿Son los modelos igual de precisos para todos los grupos de adolescentes?
+
+**Ejemplo:** modelos supervisados y árboles de decisión con la Encuesta de Conductas de Riesgo Juvenil de Estados Unidos (YRBS) para predecir intentos de suicidio, y el uso de inteligencia artificial para codificar entrevistas motivacionales.
+:::
+
+::: {custom-style="Banda Amarillo"}
+[3. Desarrollo y evaluación de intervenciones preventivas]{custom-style="Titulo Amarillo"}
+
+Diseñamos, adaptamos y evaluamos programas de prevención, sobre todo en colegios, para saber si de verdad funcionan, para quién y por qué.
+
+- Programas escolares de promoción de la salud mental.
+- Prevención del suicidio basada en evidencia.
+- Evaluación de impacto mediante ensayos aleatorizados y métodos experimentales.
+
+[Preguntas que nos hacemos]{custom-style="Etiqueta"}
+
+- ¿Qué se ha probado en América Latina y qué tan sólida es esa evidencia?
+- ¿Cómo adaptar un programa que funcionó en otro país a nuestro contexto?
+
+**Ejemplo:** la revisión sistemática de intervenciones en América Latina y España, el ensayo aleatorizado de *Directing Change* (un concurso de cortometrajes escolares) y la adaptación cultural de una intervención para jóvenes afectados por el conflicto armado en Colombia.
+:::
+
+::: {custom-style="Banda Azul"}
+[4. Sistemas de datos para investigación y política pública]{custom-style="Titulo Azul"}
+
+Construimos la infraestructura para que los datos de salud, educación y otros sectores puedan conectarse y usarse para tomar mejores decisiones.
+
+- Integración de datos administrativos de múltiples sectores.
+- Infraestructura de datos para la prevención del suicidio.
+- Herramientas para la toma de decisiones basada en evidencia.
+
+[Preguntas que nos hacemos]{custom-style="Etiqueta"}
+
+- ¿Qué datos existen sobre la salud mental de l@s adolescentes y qué les falta?
+- ¿Cómo cambian las conclusiones según cómo manejamos los datos incompletos?
+
+**Ejemplo:** el desarrollo de un sistema de datos para la prevención del suicidio juvenil, el proyecto *Braiding Data to Save Lives* y el estudio de cómo el manejo de datos perdidos cambia lo que sabemos sobre el suicidio adolescente.
+:::
+
+## ¿Y R en todo esto?
+
+Cada sublínea tiene un componente computacional. Por eso los talleres de R no son un complemento: son la forma en que hacemos la investigación.
+
+| Sublínea | Lo que aprendes en R |
+|---|---|
+| Determinantes sociales | Modelos multinivel, datos espaciales (`sf`), mapas |
+| Ciencia de datos y aprendizaje automático | `tidymodels`, validación cruzada, métricas de desempeño, equidad de los modelos |
+| Intervenciones preventivas | Análisis de ensayos, tamaños del efecto, datos perdidos (`mice`) |
+| Sistemas de datos | Integración de bases, documentación, tableros con Shiny y Quarto |
+
+# Metodología de trabajo
+
+El semillero combina tres tipos de encuentros. Todos son **presenciales** y se alternan a lo largo del semestre para que la investigación y el aprendizaje de R avancen al mismo ritmo.
+
+### Sesiones de discusión
+
+Leemos y discutimos artículos, teorías y debates del campo: ¿qué es un "factor de riesgo"?, ¿cómo pensar el suicidio en contexto?, ¿qué hace que una intervención funcione? También presentamos avances de los proyectos y recibimos retroalimentación.
+
+### Talleres de R
+
+Sesiones prácticas, con computador, para aprender y descubrir lo que R ofrece a las ciencias sociales. Cada taller parte de un problema real de nuestros proyectos y termina con código que funciona.
+
+### Sesiones de trabajo
+
+Trabajo colaborativo en los proyectos del semillero:
+
+- Búsqueda sistemática de literatura.
+- Desagregación y extracción de información de esa literatura.
+- Análisis de datos y discusión de resultados.
+- Escritura de manuscritos, pósters y ponencias.
+- Búsqueda de financiación y preparación de propuestas.
+
+## Temario tentativo de los talleres de R
+
+| Bloque | Temas |
+|---|---|
+| Fundamentos | RStudio y proyectos, tipos de datos, `tidyverse`, datos ordenados (*tidy data*) |
+| Visualización | `ggplot2`, gráficos para publicación, mapas |
+| Modelos | Regresión, modelos multinivel, datos perdidos, introducción a `tidymodels` |
+| Comunicación reproducible | Quarto: reportes, presentaciones y sitios web |
+| Colaboración | Git y GitHub, buenas prácticas de código |
+| Exploración | Shiny, análisis de texto, APIs y lo que el grupo quiera descubrir |
+
+## Ritmo del semestre
+
+- **Frecuencia:** una sesión semanal, alternando discusión, taller de R y trabajo.
+- **Trabajo autónomo:** lecturas cortas y ejercicios de R entre sesiones.
+- **Cierre de semestre:** cada equipo presenta un producto (póster, informe, sitio web o avance de manuscrito).
+
+::: {custom-style="Destacado"}
+No se necesita saber programar para empezar. Lo que sí se necesita es curiosidad y ganas de equivocarse con el código hasta que funcione.
+:::
+
+# Proyectos y publicaciones
+
+## Colaboración con ARCADIA
+
+::: {custom-style="Destacado"}
+El semillero trabaja en colaboración con **[ARCADIA for Suicide Prevention](https://www.arcadiasuicideprevention.com/)** (*A Research Center for ADolescent Interconnected Approaches for Suicide Prevention*), un centro de investigación de la Universidad de Nueva York (NYU) fundado por la Dra. Pamela Morris-Perez. ARCADIA aborda el suicidio adolescente desde el desarrollo y la salud poblacional, con un enfoque de "no hay puerta equivocada": llevar la prevención a los espacios donde están l@s jóvenes, como las escuelas, la atención primaria y las familias.
+:::
+
+## Proyectos activos
+
+### Braiding Data to Save Lives
+
+Trae el contexto, el co-diseño y las artes colaborativas a la prevención del suicidio juvenil, trenzando datos de varias fuentes y niveles. *Morris-Perez, Cañizares, Dove & DuBois · NYU Discovery Research Fund for Human Health, 2024–2026.* Demo: [braiding.netlify.app](https://braiding.netlify.app/)
+
+### Directing Change
+
+Evaluación de un concurso estructurado de cortometrajes como estrategia escolar de prevención del suicidio: teoría de cambio y ensayo controlado aleatorizado. *Con ARCADIA · NYU.* [directingchangeca.org](https://directingchangeca.org/)
+
+## Publicaciones
+
+### Prevención del suicidio y salud mental adolescente
+
+- Baiden, P., Sellers, C. M., LaBrenz, C. A., Park, Y., Ansah-Koi, S., Minogue, A. J., & **Cañizares, C.** (en prensa). Association between multiple forms of victimization and suicidal thoughts and behaviors among adolescents: Findings from the 2017–2023 national Youth Risk Behavior Survey. *Journal of Interpersonal Violence.*
+- Morris-Perez, P., Shankar, A., Benzekri, A., Abenavoli, R., Sczersputowski, J., Saragosa-Harris, D., Collins, D., **Cañizares, C.**, Russell, S., & Alvarez, K. (2026). Youth suicide prevention in the form of a structured film contest: A qualitative study to build the theory of change for Directing Change. *School Mental Health.* [doi.org/10.1007/s12310-025-09841-3](https://doi.org/10.1007/s12310-025-09841-3)
+- Baiden, P., **Cañizares, C.**, LaBrenz, C. A., Sellers, C. M., Li, Y., Glikpo, R. M., & Sarkodie, K. (2025). Effects of objective and perceived weight on suicidal ideation among adolescents: Findings from the 2015–2021 national Youth Risk Behavior Survey. *Psychiatry Research, 345*, 116380. [doi.org/10.1016/j.psychres.2025.116380](https://doi.org/10.1016/j.psychres.2025.116380)
+- Baiden, P., **Cañizares, C.**, Broni, M. N., LaBrenz, C. A., Sellers, C. M., Baiden, J. F., Aryee, E., Ansah-Koi, S., Wood, B. M., & Hall, A. (2025). Association between early sexual initiation and forced sexual intercourse with polysubstance use among adolescents: Findings from a population-based study. *Journal of Psychiatric Research, 186*, 163–171. [doi.org/10.1016/j.jpsychires.2025.04.009](https://doi.org/10.1016/j.jpsychires.2025.04.009)
+- Desrosiers, A., Pineros-Leano, M., Saran, I., **Escobar-Cañizares, C.**, Pineros-Leano, N., Jimenez, M. P., Moya, A., & Betancourt, T. (2025). Integrating a culturally adapted mental health intervention within entrepreneurship training for displaced youth in Colombia: A pilot randomized controlled trial. *Conflict and Health, 19*(1), 54. [doi.org/10.1186/s13031-025-00675-z](https://doi.org/10.1186/s13031-025-00675-z)
+- Pineros-Leano, M., Desrosiers, A., Piñeros-Leaño, N., Moya, A., **Cañizares, C.**, Tam, L., & Betancourt, T. S. (2024). Cultural adaptation of an evidence-based intervention to address mental health among youth affected by armed conflict in Colombia: An application of the ADAPT-ITT approach and FRAME-IS reporting protocols. *Cambridge Prisms: Global Mental Health, 11*, e114. [doi.org/10.1017/gmh.2024.106](https://doi.org/10.1017/gmh.2024.106)
+- **Cañizares, C.**, & Macgowan, M. J. (2023). Interventions for adolescent suicide ideation and suicide attempts in Latin America and Spain: A systematic review. *Research on Social Work Practice, 34*(4), 433–453. [doi.org/10.1177/10497315231178462](https://doi.org/10.1177/10497315231178462)
+
+### Ciencia de datos, inteligencia artificial y métodos
+
+- Cardozo, F., Brown, E., Mejía-Trujillo, J., Balise, R., **Cañizares, C.**, Pérez-Gómez, A., St George, S., & Gabbay, V. (2026). Automating motivational interviewing coding in adolescent substance use prevention: Human-AI agreement study. *JMIR AI, 5.* [doi.org/10.2196/95964](https://doi.org/10.2196/95964)
+- **Cañizares, C.**, Gómez-Maquet, Y., Ferro, E., Torres, C. A., Agudelo, D. M., & Odom, G. (2025). Using tree-based models to identify factors contributing to trait negative affect in adults. *BMC Psychology, 13*(1), 1–11. [doi.org/10.1186/s40359-024-02245-z](https://doi.org/10.1186/s40359-024-02245-z)
+- Macgowan, M. J., Tapia, M. I., & **Cañizares, C.** (2025). Preliminary test of a Spanish version of the group engagement measure to advance evidence-based practice in groups. *Psicología Social Revista Universitaria, 46*, 91–102. [doi.org/10.7179/PSRI_2024.46.05](https://doi.org/10.7179/PSRI_2024.46.05)
+
+### Desarrollo, familia y depresión
+
+- Rafieifar, M., Huang, H., Adeleke, C., & **Cañizares, C.** (2025). Parenting stress in US immigrant families: The role of social support, economic stability and immigration status. *Child & Family Social Work.* [doi.org/10.1111/cfs.70093](https://doi.org/10.1111/cfs.70093)
+- Gómez-Maquet, Y., Velásquez Toledo, M., **Cañizares, C.**, Uribe, C., Manzanilla, I., Ferro, E., Agudelo, M., Arenas Borrero, Á., & Lattig, M. (2022). The role of cognitive schemas and childhood adversity in the likelihood of developing major depressive disorder. *Revista Latinoamericana de Psicología, 54.* [doi.org/10.14349/rlp.2022.v54.8](https://doi.org/10.14349/rlp.2022.v54.8)
+- Gómez-Maquet, Y., Ángel, J. D., **Cañizares, C.**, Lattig, M. C., Agudelo, D. M., Arenas, Á., & Ferro, E. (2020). The role of stressful life events appraisal in major depressive disorder. *Revista Colombiana de Psiquiatría, 49*(2), 68–75. [doi.org/10.1016/j.rcp.2018.07.004](https://doi.org/10.1016/j.rcp.2018.07.004)
+- Horn, A., **Cañizares, C.**, & Gómez-Maquet, Y. (2014). Prevention of adolescent depression in the Spanish-speaking world. *International Journal of Environmental Research and Public Health, 11*, 5665–5683. [doi.org/10.3390/ijerph110605665](https://doi.org/10.3390/ijerph110605665)
+
+### Trabajo social con grupos y otras publicaciones
+
+- Macgowan, M. J., Gardella, L. G., Simon, S. R., Prinsloo, R., Baar, H., Seck, M., Astray, A. A., **Cañizares, C.**, & Muskat, B. (2025). Developing online considerations for the IASWG standards on social work with groups: A tribute to Charles Garvin. *Social Work With Groups*, 1–16. [doi.org/10.1080/01609513.2025.2539426](https://doi.org/10.1080/01609513.2025.2539426)
+- **Cañizares, C.** (2025). Bridging the gaps: Addressing health inequities in people with serious mental health illness: A call to action, edited by Leopoldo J. Cabassa [Reseña de libro]. *Journal of Evidence-Based Social Work*, 1–3. [doi.org/10.1080/26408066.2025.2480397](https://doi.org/10.1080/26408066.2025.2480397)
+- Macgowan, M. J., Kilbane, T., Muskat, B., **Cañizares, C.**, Greenblatt, A., & Wong, S. E. (en prensa). Group work evaluative research: Four perspectives in a global context. En C. S. Cohen, M. J. Macgowan & R. Toseland (Eds.), *Routledge International Handbook of Social Work with Groups.* Routledge.
+- Macgowan, M. J., & **Cañizares, C.** (2023). La formación de grupos basada en la evidencia para el trabajo con familias. En *La formación de los profesionales en programas de educación familiar: claves para el éxito.* Octaedro.
+
+### En revisión y en preparación
+
+- **Cañizares, C.**, Shankar, A., Cardozo, F., Balise, R., & Morris-Perez, P. (aceptado, *PLOS ONE*). Association between plain-water consumption and suicide attempts among U.S. adolescents.
+- **Cañizares, C.**, Macgowan, M. J., Potocky, M., Huang, H., Petit, J. M., & Balise, R. R. (en revisión). Predicting suicide attempts among USA high school students using supervised machine learning methods.
+- **Cañizares, C.**, Cardozo, F., & Balise, R. (en revisión). Does missing data handling shape what we know about adolescent suicide? A multi-method comparison using national survey data.
+- **Cañizares, C.**, Shankar, A., Edema, K., Benzekri, A., & Morris-Perez, P. (en revisión). Does mental health salience or incentive timing matter? A randomized study of gift card delivery and adolescent survey participation in a suicide prevention study.
+- Macgowan, M. J., **Cañizares, C.**, Rafieifar, M., Sánchez-Meca, J., & López-López, J. A. (en revisión). Interventions for adult survivors of mass-casualty events: A systematic review and network meta-analysis.
+- **Cañizares, C.**, Cardozo, F., Petit, J., Morris-Perez, P., & Balise, R. (en preparación). Differentiating suicide attempts with and without ideation in adolescents: A tree-based analysis using the 2023 YRBS.
+- Gómez-Maquet, Y., **Cañizares, C.**, Ferro, E., & Torres, C. (en preparación). Longitudinal analysis of cognitive schemas in depressed patients: A Colombian cohort study.
+
+## Paquetes de R
+
+Parte de lo que hacemos en el semillero es convertir nuestro trabajo en herramientas que otr@s puedan usar. Estos son paquetes de R que hemos desarrollado:
+
+- **DedooseR**: Monitoreo y análisis de exportaciones de datos cualitativos de Dedoose. *Shankar, Cañizares, Cardozo, Stockmans & Morris-Perez (2026).* [abiraahmi.github.io/DedooseR](https://abiraahmi.github.io/DedooseR/)
+
+- **ghosted**: Desidentificación y procesamiento por lotes de transcripciones. *Shankar, Cañizares & Cardozo (2026).* [abiraahmi.github.io/ghosted](https://abiraahmi.github.io/ghosted/)
+
+- **dissertationData**: Datos limpios y combinados del YRBS 2017, 2019 y 2021, listos para analizar. *Cañizares & Cardozo (2023).* [ccani007.github.io/dissertationData](https://ccani007.github.io/dissertationData/index.html)
+
+- **afterthoughts**: Preguntas de reflexión para que l@s estudiantes enriquezcan su experiencia de aprendizaje. *Cañizares (2025).* [ccani007.github.io/afterthoughts](https://ccani007.github.io/afterthoughts/)
+
+# ¿Quién puede unirse?
+
+## Perfil de estudiantes
+
+CreceR está abierto a **estudiantes de psicología** interesad@s en la salud mental de niños, niñas, adolescentes y jóvenes.
+
+Traes la teoría del desarrollo, la salud mental y la mirada clínica y comunitaria. Aquí aprendes a programar en R desde cero y a trabajar con datos reales.
+
+## Cómo vincularte
+
+Puedes hacer parte del semillero **con créditos académicos** o **de manera voluntaria**. En los dos casos vienes a las sesiones y trabajas en los proyectos.
+
+## Lo que buscamos
+
+- Interés genuino por la salud mental y la prevención del suicidio.
+- Ganas de aprender R, **sin importar el nivel de partida**.
+- Compromiso con las sesiones presenciales y con el trabajo en equipo.
+- Responsabilidad y cuidado en el manejo de información sensible.
+
+## Lo que ofrecemos
+
+- Participación en proyectos de investigación reales.
+- Formación práctica y continua en R.
+- Oportunidades de coautoría y de presentar en eventos académicos.
+- Acompañamiento en la formulación de tesis, prácticas y propuestas de posgrado.
+
+## ¿Cómo unirse?
+
+Cuéntanos quién eres, qué estudias y por qué te interesa el semillero: [ee.kobotoolbox.org/x/a896yhmR](https://ee.kobotoolbox.org/x/a896yhmR)

@@ -1,0 +1,80 @@
+---
+title: "Proyectos y publicaciones"
+---
+
+## Colaboración con ARCADIA
+
+El semillero trabaja en colaboración con **[ARCADIA for Suicide Prevention](https://www.arcadiasuicideprevention.com/)** (*A Research Center for ADolescent Interconnected Approaches for Suicide Prevention*), un centro de investigación de la Universidad de Nueva York (NYU) fundado por la Dra. Pamela Morris-Perez. ARCADIA aborda el suicidio adolescente desde el desarrollo y la salud poblacional, con un enfoque de "no hay puerta equivocada": llevar la prevención a los espacios donde están l@s jóvenes, como las escuelas, la atención primaria y las familias.
+
+[🌐 Visitar el sitio de ARCADIA](https://www.arcadiasuicideprevention.com/)
+
+## Proyectos activos
+
+### 🧶 Braiding Data to Save Lives
+
+Trae el contexto, el co-diseño y las artes colaborativas a la prevención del suicidio juvenil, trenzando datos de varias fuentes y niveles.
+
+*Morris-Perez, Cañizares, Dove & DuBois · NYU Discovery Research Fund for Human Health, 2024–2026.* [🎛️ Demo](https://braiding.netlify.app/)
+
+### 🎬 Directing Change
+
+Evaluación de un concurso estructurado de cortometrajes como estrategia escolar de prevención del suicidio: teoría de cambio y ensayo controlado aleatorizado.
+
+*Con ARCADIA · NYU.* [🌐 directingchangeca.org](https://directingchangeca.org/)
+
+## Publicaciones
+
+### Prevención del suicidio y salud mental adolescente
+
+- Baiden, P., Sellers, C. M., LaBrenz, C. A., Park, Y., Ansah-Koi, S., Minogue, A. J., & **Cañizares, C.** (en prensa). Association between multiple forms of victimization and suicidal thoughts and behaviors among adolescents: Findings from the 2017–2023 national Youth Risk Behavior Survey. *Journal of Interpersonal Violence.*
+- Morris-Perez, P., Shankar, A., Benzekri, A., Abenavoli, R., Sczersputowski, J., Saragosa-Harris, D., Collins, D., **Cañizares, C.**, Russell, S., & Alvarez, K. (2026). Youth suicide prevention in the form of a structured film contest: A qualitative study to build the theory of change for Directing Change. *School Mental Health.* [doi.org/10.1007/s12310-025-09841-3](https://doi.org/10.1007/s12310-025-09841-3)
+- Baiden, P., **Cañizares, C.**, LaBrenz, C. A., Sellers, C. M., Li, Y., Glikpo, R. M., & Sarkodie, K. (2025). Effects of objective and perceived weight on suicidal ideation among adolescents: Findings from the 2015–2021 national Youth Risk Behavior Survey. *Psychiatry Research, 345*, 116380. [doi.org/10.1016/j.psychres.2025.116380](https://doi.org/10.1016/j.psychres.2025.116380)
+- Baiden, P., **Cañizares, C.**, Broni, M. N., LaBrenz, C. A., Sellers, C. M., Baiden, J. F., Aryee, E., Ansah-Koi, S., Wood, B. M., & Hall, A. (2025). Association between early sexual initiation and forced sexual intercourse with polysubstance use among adolescents: Findings from a population-based study. *Journal of Psychiatric Research, 186*, 163–171. [doi.org/10.1016/j.jpsychires.2025.04.009](https://doi.org/10.1016/j.jpsychires.2025.04.009)
+- Desrosiers, A., Pineros-Leano, M., Saran, I., **Escobar-Cañizares, C.**, Pineros-Leano, N., Jimenez, M. P., Moya, A., & Betancourt, T. (2025). Integrating a culturally adapted mental health intervention within entrepreneurship training for displaced youth in Colombia: A pilot randomized controlled trial. *Conflict and Health, 19*(1), 54. [doi.org/10.1186/s13031-025-00675-z](https://doi.org/10.1186/s13031-025-00675-z)
+- Pineros-Leano, M., Desrosiers, A., Piñeros-Leaño, N., Moya, A., **Cañizares, C.**, Tam, L., & Betancourt, T. S. (2024). Cultural adaptation of an evidence-based intervention to address mental health among youth affected by armed conflict in Colombia: An application of the ADAPT-ITT approach and FRAME-IS reporting protocols. *Cambridge Prisms: Global Mental Health, 11*, e114. [doi.org/10.1017/gmh.2024.106](https://doi.org/10.1017/gmh.2024.106)
+- **Cañizares, C.**, & Macgowan, M. J. (2023). Interventions for adolescent suicide ideation and suicide attempts in Latin America and Spain: A systematic review. *Research on Social Work Practice, 34*(4), 433–453. [doi.org/10.1177/10497315231178462](https://doi.org/10.1177/10497315231178462)
+
+### Ciencia de datos, inteligencia artificial y métodos
+
+- Cardozo, F., Brown, E., Mejía-Trujillo, J., Balise, R., **Cañizares, C.**, Pérez-Gómez, A., St George, S., & Gabbay, V. (2026). Automating motivational interviewing coding in adolescent substance use prevention: Human-AI agreement study. *JMIR AI, 5.* [doi.org/10.2196/95964](https://doi.org/10.2196/95964)
+- **Cañizares, C.**, Gómez-Maquet, Y., Ferro, E., Torres, C. A., Agudelo, D. M., & Odom, G. (2025). Using tree-based models to identify factors contributing to trait negative affect in adults. *BMC Psychology, 13*(1), 1–11. [doi.org/10.1186/s40359-024-02245-z](https://doi.org/10.1186/s40359-024-02245-z)
+- Macgowan, M. J., Tapia, M. I., & **Cañizares, C.** (2025). Preliminary test of a Spanish version of the group engagement measure to advance evidence-based practice in groups. *Psicología Social Revista Universitaria, 46*, 91–102. [doi.org/10.7179/PSRI_2024.46.05](https://doi.org/10.7179/PSRI_2024.46.05)
+
+### Desarrollo, familia y depresión
+
+- Rafieifar, M., Huang, H., Adeleke, C., & **Cañizares, C.** (2025). Parenting stress in US immigrant families: The role of social support, economic stability and immigration status. *Child & Family Social Work.* [doi.org/10.1111/cfs.70093](https://doi.org/10.1111/cfs.70093)
+- Gómez-Maquet, Y., Velásquez Toledo, M., **Cañizares, C.**, Uribe, C., Manzanilla, I., Ferro, E., Agudelo, M., Arenas Borrero, Á., & Lattig, M. (2022). The role of cognitive schemas and childhood adversity in the likelihood of developing major depressive disorder. *Revista Latinoamericana de Psicología, 54.* [doi.org/10.14349/rlp.2022.v54.8](https://doi.org/10.14349/rlp.2022.v54.8)
+- Gómez-Maquet, Y., Ángel, J. D., **Cañizares, C.**, Lattig, M. C., Agudelo, D. M., Arenas, Á., & Ferro, E. (2020). The role of stressful life events appraisal in major depressive disorder. *Revista Colombiana de Psiquiatría, 49*(2), 68–75. [doi.org/10.1016/j.rcp.2018.07.004](https://doi.org/10.1016/j.rcp.2018.07.004)
+- Horn, A., **Cañizares, C.**, & Gómez-Maquet, Y. (2014). Prevention of adolescent depression in the Spanish-speaking world. *International Journal of Environmental Research and Public Health, 11*, 5665–5683. [doi.org/10.3390/ijerph110605665](https://doi.org/10.3390/ijerph110605665)
+
+### Trabajo social con grupos y otras publicaciones
+
+- Macgowan, M. J., Gardella, L. G., Simon, S. R., Prinsloo, R., Baar, H., Seck, M., Astray, A. A., **Cañizares, C.**, & Muskat, B. (2025). Developing online considerations for the IASWG standards on social work with groups: A tribute to Charles Garvin. *Social Work With Groups*, 1–16. [doi.org/10.1080/01609513.2025.2539426](https://doi.org/10.1080/01609513.2025.2539426)
+- **Cañizares, C.** (2025). Bridging the gaps: Addressing health inequities in people with serious mental health illness: A call to action, edited by Leopoldo J. Cabassa [Reseña de libro]. *Journal of Evidence-Based Social Work*, 1–3. [doi.org/10.1080/26408066.2025.2480397](https://doi.org/10.1080/26408066.2025.2480397)
+- Macgowan, M. J., Kilbane, T., Muskat, B., **Cañizares, C.**, Greenblatt, A., & Wong, S. E. (en prensa). Group work evaluative research: Four perspectives in a global context. En C. S. Cohen, M. J. Macgowan & R. Toseland (Eds.), *Routledge International Handbook of Social Work with Groups.* Routledge.
+- Macgowan, M. J., & **Cañizares, C.** (2023). La formación de grupos basada en la evidencia para el trabajo con familias. En *La formación de los profesionales en programas de educación familiar: claves para el éxito.* Octaedro.
+
+### En revisión y en preparación
+
+- **Cañizares, C.**, Shankar, A., Cardozo, F., Balise, R., & Morris-Perez, P. (aceptado, *PLOS ONE*). Association between plain-water consumption and suicide attempts among U.S. adolescents.
+- **Cañizares, C.**, Macgowan, M. J., Potocky, M., Huang, H., Petit, J. M., & Balise, R. R. (en revisión). Predicting suicide attempts among USA high school students using supervised machine learning methods.
+- **Cañizares, C.**, Cardozo, F., & Balise, R. (en revisión). Does missing data handling shape what we know about adolescent suicide? A multi-method comparison using national survey data.
+- **Cañizares, C.**, Shankar, A., Edema, K., Benzekri, A., & Morris-Perez, P. (en revisión). Does mental health salience or incentive timing matter? A randomized study of gift card delivery and adolescent survey participation in a suicide prevention study.
+- Macgowan, M. J., **Cañizares, C.**, Rafieifar, M., Sánchez-Meca, J., & López-López, J. A. (en revisión). Interventions for adult survivors of mass-casualty events: A systematic review and network meta-analysis.
+- **Cañizares, C.**, Cardozo, F., Petit, J., Morris-Perez, P., & Balise, R. (en preparación). Differentiating suicide attempts with and without ideation in adolescents: A tree-based analysis using the 2023 YRBS.
+- Gómez-Maquet, Y., **Cañizares, C.**, Ferro, E., & Torres, C. (en preparación). Longitudinal analysis of cognitive schemas in depressed patients: A Colombian cohort study.
+
+## Paquetes de R
+
+Parte de lo que hacemos en el semillero es convertir nuestro trabajo en herramientas que otr@s puedan usar. Estos son paquetes de R que hemos desarrollado:
+
+- 📦 **[DedooseR](https://abiraahmi.github.io/DedooseR/).** Monitoreo y análisis de exportaciones de datos cualitativos de Dedoose. *Shankar, Cañizares, Cardozo, Stockmans & Morris-Perez (2026).*
+- 📦 **[ghosted](https://abiraahmi.github.io/ghosted/).** Desidentificación y procesamiento por lotes de transcripciones. *Shankar, Cañizares & Cardozo (2026).*
+- 📦 **[dissertationData](https://ccani007.github.io/dissertationData/index.html).** Datos limpios y combinados del YRBS 2017, 2019 y 2021, listos para analizar. *Cañizares & Cardozo (2023).*
+- 📦 **[afterthoughts](https://ccani007.github.io/afterthoughts/).** Preguntas de reflexión para que l@s estudiantes enriquezcan su experiencia de aprendizaje. *Cañizares (2025).*
+
+## Más información
+
+- [🌐 Sitio web de Catalina Cañizares](https://ccani007.github.io/ccani_website/)
+- [💻 GitHub](https://github.com/ccani007)
+- [🆔 ORCID](https://orcid.org/0000-0002-6854-5205)
